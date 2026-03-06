@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPV Retail — Sistema en construcción</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0f172a;
+            color: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 3rem;
+            max-width: 520px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+        .badge {
+            display: inline-block;
+            background: #22c55e20;
+            color: #22c55e;
+            border: 1px solid #22c55e40;
+            border-radius: 999px;
+            padding: 0.25rem 1rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.5rem;
+        }
+        h1 { font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .subtitle { color: #94a3b8; margin-bottom: 2rem; }
+        .check-list { list-style: none; text-align: left; margin-bottom: 2rem; }
+        .check-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #334155;
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+        .check-list li:last-child { border-bottom: none; }
+        .ok { color: #22c55e; font-weight: bold; }
+        .links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            display: inline-block;
+            padding: 0.6rem 1.5rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+        .btn:hover { opacity: 0.85; }
+        .btn-primary { background: #3b82f6; color: #fff; }
+        .btn-secondary { background: #334155; color: #f1f5f9; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="badge">✓ Hito 1.1 completado</div>
+        <h1>TPV Retail</h1>
+        <p class="subtitle">Sistema de Punto de Venta Web — Django + PostgreSQL</p>
+
+        <ul class="check-list">
+            <li><span class="ok">✓</span> Django 5.x corriendo correctamente</li>
+            <li><span class="ok">✓</span> PostgreSQL conectado vía Docker</li>
+            <li><span class="ok">✓</span> Settings por entorno configurados</li>
+            <li><span class="ok">✓</span> Whitenoise para archivos estáticos</li>
+            <li><span class="ok">✓</span> Variables de entorno con django-environ</li>
+        </ul>
+
+        <div class="links">
+            <a href="/admin/" class="btn btn-primary">Panel de Admin</a>
+            <a href="/admin/login/" class="btn btn-secondary">Iniciar sesión</a>
+        </div>
+    </div>
+</body>
+</html>

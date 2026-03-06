@@ -1,0 +1,25 @@
+# ─── Core Framework ──────────────────────────────────────────────
+Django==5.1.6
+djangorestframework==3.15.2
+
+# ─── Base de datos ───────────────────────────────────────────────
+psycopg2-binary==2.9.9
+
+# ─── Variables de entorno ────────────────────────────────────────
+django-environ==0.11.2
+
+# ─── Archivos estáticos en producción ────────────────────────────
+whitenoise==6.8.2
+
+# ─── Servidor WSGI de producción ─────────────────────────────────
+gunicorn==23.0.0
+
+# ─── Imágenes de productos ───────────────────────────────────────
+Pillow==11.1.0
+
+# ─── Reportes (Fase 4) ───────────────────────────────────────────
+reportlab==4.2.5
+openpyxl==3.1.5
+
+# ─── Tests y cobertura (Fase 5) ──────────────────────────────────
+coverage==7.6.10
